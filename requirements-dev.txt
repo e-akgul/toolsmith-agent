@@ -1,0 +1,2 @@
+# Test/dev tooling — used by CI's test job and locally. Not needed at runtime.
+pytest>=8

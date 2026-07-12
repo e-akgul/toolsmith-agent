@@ -1,0 +1,7 @@
+# Core runtime — deliberately light and torch-free. The whole agent + MCP
+# server runs on these plus the Python standard library (sqlite3, ast, pathlib).
+mcp[cli]>=1.2
+pydantic>=2.6
+pydantic-settings>=2.2
+python-dotenv>=1.0
+sqlglot>=25

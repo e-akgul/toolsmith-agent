@@ -1,0 +1,4 @@
+# OPTIONAL: the real-model provider. Install + set GROQ_API_KEY + LLM_PROVIDER=groq
+# to drive the SAME agent loop with a real (free-tier) model. Not required — the
+# default mock provider runs everything offline.
+groq>=0.11
