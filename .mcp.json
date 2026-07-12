@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "toolsmith": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--with", "mcp[cli]",
+        "--with", "pydantic-settings",
+        "--with", "python-dotenv",
+        "--with", "sqlglot",
+        "mcp_server/server.py"
+      ]
+    }
+  }
+}
